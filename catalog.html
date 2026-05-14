@@ -1,0 +1,59 @@
+
+<html lang="ru">
+<meta charset="UTF-8">
+ <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/responsive.css">
+<section class="catalog section">
+  <div class="container catalog-layout">
+
+    <aside class="filters">
+
+      <h3>Фильтры</h3>
+
+      <div class="filter-group">
+        <label>
+          Категория
+        </label>
+
+        <select id="categoryFilter">
+          <option value="all">Все</option>
+          <option value="fishing">Рыбалка</option>
+          <option value="hunting">Охота</option>
+          <option value="tourism">Туризм</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Цена до</label>
+        <input type="range" id="priceRange">
+      </div>
+
+    </aside>
+
+    <div>
+
+      <div class="catalog-topbar">
+        <input
+          type="text"
+          placeholder="Поиск товаров"
+          id="searchInput"
+        >
+      </div>
+
+      <div class="products-grid" id="productsContainer">
+      </div>
+
+    </div>
+
+  </div>
+  <script
+  src="js/catalog.js"
+  src="js/filters.js"
+  ></script>
+</section>

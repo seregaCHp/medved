@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест API</title>
+</head>
+<body>
+    <h1>Тест подключения к API</h1>
+    <div id="result">Проверяем...</div>
+
+    <script>
+        fetch('api/products/get_products.php')
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('result').innerHTML = 
+                    '✅ API работает! Товаров: ' + data.length;
+            })
+            .catch(error => {
+                document.getElementById('result').innerHTML = 
+                    '❌ Ошибка: ' + error.message;
+            });
+    </script>
+</body>
+</html>
